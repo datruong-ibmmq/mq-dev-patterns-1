@@ -14,10 +14,4 @@
  * limitations under the License.
  **/
 
-@use '@carbon/react/scss/spacing' as *;
-@use '@carbon/react/scss/theme' as *;
-
-@mixin landing-page-background() {
-  background-color: $layer-01;
-  position: relative;
-}
+export { default } from './DevHandbook';
